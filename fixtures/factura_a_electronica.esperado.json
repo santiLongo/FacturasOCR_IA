@@ -1,0 +1,39 @@
+{
+  "data": {
+    "tipoComprobante": 1,
+    "tipoComprobanteDesc": "Factura A",
+    "letra": "A",
+    "puntoVenta": 216,
+    "numero": 8027,
+    "numeroFormateado": "00216-00008027",
+    "fechaEmision": "2026-09-30",
+    "moneda": "PES",
+    "condicionVenta": "CTDO - 7 DÍAS FF",
+    "emisorCuit": "30627062490",
+    "emisorRazonSocial": null,
+    "emisorCondicionIva": null,
+    "receptorTipoDoc": 80,
+    "receptorNroDoc": "30707514627",
+    "receptorRazonSocial": "GRA FER S R L",
+    "receptorCondicionIva": null,
+    "netoGravado": 599569.43,
+    "noGravado": null,
+    "exento": null,
+    "iva": [
+      {
+        "alicuota": 21.0,
+        "importe": 125909.58
+      }
+    ],
+    "ivaTotal": 125909.58,
+    "percepcionIva": null,
+    "percepcionIibb": null,
+    "otrosTributos": null,
+    "total": 725479.01,
+    "autorizacionTipo": "CAE",
+    "autorizacionCodigo": "86395381748514",
+    "autorizacionVencimiento": "2026-10-10"
+  },
+  "warnings": {},
+  "errors": {}
+}

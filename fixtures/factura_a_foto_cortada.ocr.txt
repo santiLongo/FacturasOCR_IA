@@ -1,0 +1,35 @@
+Ñ Factura "A"
+0216-00008027
+y ] Código
+e LN 4 No1 30/09/2026
+ORIGINAL
+C.U.I.T.: 30-62706249-0
+Ag rO Ing. Brutos: 9042459675
+Fecha inicio act.: 24/09/1996
+LUIS A. CARRIZO Y CIA SRL IVA: Responsable Inscripto
+Córdoba - 5223 - COLONIA CAROYA - Ruta 9 Norte KM 747
+Email:infoOlac.com.ar - Tel.:03525 - 463520
+A AAA
+Cliente: GRA FERSRL (01741) CUIT: 30-70751462-7
+Domicilio: 2 DE DICIEMBRE O Condición IVA: Responsable Inscripto
+Localidad: 2345-2 VILLA TRINIDAD (SANTA FÉ) Ing. Brutos:
+Condición de pago: CTDO - 7 DÍAS FF Vendedor:
+Atico Comprobante | Cantidad | Precio | Wo IVA
+Recupero de Gasto - Acondicionamiento - 0000337 OV 0001-00062710 599.569,43 599.569,43
+Cotizacion Moneda: 1,00
+SON: SETECIENTOS VEINTICINCO MIL CUATROCIENTOS SETENTA Y NUEVE PESOS CON 1/100 599.569,43
+VENCIMIENTOS 599.569,43
+07/10/2026 $ 725.479,01 [No Gravado y Exento [| __ |
+599.569,43
+OESERVA CIONES [iva 10,50% >| ____ |
+125.909,58
+[IVA 27,00% [|_______ |
+[Percepción IVA” [| ___ |
+[Percepción IIBB_ [| ___ |
+$ 725.479,01
+Detalle de percepción/es de IIBB calculadas
+Provincia Importe Base  Alícuota IIBB Importe IIBB
+Datos Bancarios: Banco Santander cta cte en pesos nro 1968/8 suc 246 Cbu 0720246120000000196886
+Transcurrido el plazo estipulado para el pago sin que el mismo se hubiera verificado, se devengará automáticamente un interés moratorio diario
+equivalente a la tasa nominal anual (TNA) Vigente para préstamos personales del Banco de la Nación Argentina, aplicable durante todo el
+período en que perdure la mora.

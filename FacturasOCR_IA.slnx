@@ -1,0 +1,15 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/FacturaExtractor.Api/FacturaExtractor.Api.csproj" />
+    <Project Path="src/FacturaExtractor.Application/FacturaExtractor.Application.csproj" />
+    <Project Path="src/FacturaExtractor.Infrastructure/FacturaExtractor.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FacturaExtractor.Tests/FacturaExtractor.Tests.csproj" />
+  </Folder>
+</Solution>

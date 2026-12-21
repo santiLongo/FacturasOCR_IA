@@ -1,0 +1,38 @@
+{
+  "data": {
+    "tipoComprobante": 1,
+    "tipoComprobanteDesc": "Factura A",
+    "letra": "A",
+    "puntoVenta": 216,
+    "numero": 8027,
+    "numeroFormateado": "00216-00008027",
+    "fechaEmision": "2026-09-30",
+    "moneda": "PES",
+    "condicionVenta": "CTDO - 7 DÍAS FF",
+    "emisorCuit": "30627062490",
+    "emisorRazonSocial": null,
+    "emisorCondicionIva": null,
+    "receptorTipoDoc": 80,
+    "receptorNroDoc": "30707514627",
+    "receptorRazonSocial": "GRA FERSRL",
+    "receptorCondicionIva": null,
+    "netoGravado": null,
+    "noGravado": null,
+    "exento": null,
+    "iva": [],
+    "ivaTotal": null,
+    "percepcionIva": null,
+    "percepcionIibb": null,
+    "otrosTributos": null,
+    "total": null,
+    "autorizacionTipo": null,
+    "autorizacionCodigo": null,
+    "autorizacionVencimiento": null
+  },
+  "warnings": {},
+  "errors": {
+    "total": "No se pudo leer",
+    "autorizacionTipo": "No se pudo leer",
+    "autorizacionCodigo": "No se pudo leer"
+  }
+}

@@ -1,0 +1,29 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    volumes: [ollama:/root/.ollama]
+    environment:
+      - OLLAMA_NUM_PARALLEL=1
+      - OLLAMA_MAX_LOADED_MODELS=1
+      - OLLAMA_KEEP_ALIVE=5m
+    deploy:
+      resources:
+        limits: { memory: 6g }
+
+  factura-api:
+    build: .
+    restart: unless-stopped
+    depends_on: [ollama]
+    ports: ["127.0.0.1:8010:8080"]   # solo local; exponelo por tu reverse proxy
+    environment:
+      - FacturaExtractor__Ollama__Url=http://ollama:11434
+      - FacturaExtractor__Ollama__Modelo=qwen2.5:3b       # en VM chica: qwen2.5:1.5b
+      - FacturaExtractor__Ollama__Habilitado=true
+      - FacturaExtractor__ApiKey=cambiame
+    deploy:
+      resources:
+        limits: { memory: 512m }
+
+volumes:
+  ollama:
