@@ -1,6 +1,6 @@
 # SPEC — Extracción solo con IA
 
-Estado: **lista para implementar** (anotada el 2026-12-08). Todas las decisiones de la sección 6 están tomadas, salvo la de tiempo de respuesta (5), que se mide al implementar.
+Estado: **postergada** (2026-12-21: se deja el código como está por ahora). Anotada el 2026-12-08. Todas las decisiones de la sección 6 están tomadas, salvo la de tiempo de respuesta (5), que se mide al implementar.
 
 ## Objetivo
 
